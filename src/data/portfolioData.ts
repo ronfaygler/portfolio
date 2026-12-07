@@ -1,4 +1,5 @@
 import aiLogAnalysisImage from "../assets/log-analysis.jpg";
+import leadsImage from "../assets/leads.png";
 import travelTipsImage from "../assets/travel-tips.jpg";
 import qaVqaImage from "../assets/vqa-final-project.jpeg";
 import wikiSearchImage from "../assets/wiki.jpg";
@@ -39,11 +40,20 @@ export const projects: Project[] = [
   {
     title: "AI Log Analysis",
     description:
-      "An AI-powered tool that scans production logs with Claude and turns them into a quick summary, a severity rating, and a suggested fix — so you don't have to dig through raw logs yourself.",
+      "An AI-powered tool that scans production logs with Claude and turns them into a quick summary, a severity rating, and a suggested fix - so you don't have to dig through raw logs yourself.",
     image: aiLogAnalysisImage,
     tags: ["Claude API", "Docker", "Redis", "Microservices", "Node.js", "React"],
     githubUrl: "https://github.com/ronfaygler/AI-Log-Analysis",
     demoUrl: "https://ai-log-analysis-ten.vercel.app/",
+  },
+  {
+    title: "Lead Capture Platform",
+    description:
+      "A lead-capture web app with a multi-step form, VIN decoding, and email delivery via Resend, deployed on Cloudflare Workers. Built test-driven with Claude Code, reaching 99.7% test coverage.",
+    image: leadsImage,
+    tags: ["Next.js", "TypeScript", "Cloudflare Workers", "Resend", "TDD"],
+    githubUrl: "https://github.com/ronfaygler/quotescan",
+    demoUrl: "https://maibinsuranceservices.com",
   },
   {
     title: "World Attractions Website",
